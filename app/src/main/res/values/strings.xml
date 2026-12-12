@@ -1,0 +1,207 @@
+<resources>
+    <string name="app_name">Lockora</string>
+    <string name="app_tagline">Cybersecurity Control Center</string>
+
+    <!-- Top Bar & Bottom Navigation -->
+    <string name="top_bar_title">LOCKORA</string>
+    <string name="top_bar_status">STANDBY</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_theme">Theme</string>
+    <string name="action_back">Back</string>
+    <string name="nav_bottom_home">Home</string>
+    <string name="nav_bottom_apps">Apps</string>
+    <string name="nav_bottom_auth">Styles</string>
+    <string name="nav_bottom_settings">Settings</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_actions_title">QUICK CONTROLS</string>
+    <string name="quick_action_apps">Protect Apps</string>
+    <string name="quick_action_auth">Lock Protocol</string>
+    <string name="quick_action_anim">FX Studio</string>
+    <string name="quick_action_events">Audit Log</string>
+    <string name="quick_action_theme">Themes</string>
+
+    <!-- Security Status Card -->
+    <string name="security_status_title">DEFENSE SYSTEM STATUS</string>
+    <string name="security_status_unarmed">System Unarmed</string>
+    <string name="security_status_not_configured">Protection: Not Configured</string>
+    <string name="security_status_desc">App locking service is not active. Setup authentication and select target applications to initialize defense.</string>
+    <string name="btn_configure_defense">Configure Protection</string>
+
+    <!-- Overview Counters -->
+    <string name="stat_protected_apps">Protected Apps</string>
+    <string name="stat_protected_apps_val">0 Apps</string>
+    <string name="stat_auth_method">Auth Method</string>
+    <string name="stat_auth_method_val">Not Configured</string>
+    <string name="stat_guard_mode">Guard Mode</string>
+    <string name="stat_guard_mode_val">Inactive</string>
+    <string name="stat_security_vault">Vault Status</string>
+    <string name="stat_security_vault_val">Empty</string>
+
+    <!-- Setup Progress -->
+    <string name="setup_progress_title">DEFENSE INITIALIZATION</string>
+    <string name="setup_progress_status">0 of 3 Requirements Met</string>
+    <string name="setup_step_1">1. Authentication Credentials: Not Set</string>
+    <string name="setup_step_2">2. Protected Application Target: 0 Selected</string>
+    <string name="setup_step_3">3. App-Lock Accessibility Service: Required</string>
+    <string name="accessibility_service_label">Lockora Enforcement</string>
+    <string name="accessibility_service_description">Detects when a user-selected protected application enters the foreground so Lockora can present your authentication screen. Only foreground package transitions are checked; screen content and text are never read or stored.</string>
+
+    <!-- Main Navigation Cards -->
+    <string name="nav_app_selection_title">App Selection</string>
+    <string name="nav_app_selection_desc">Select installed applications to guard behind authentication barriers</string>
+    <string name="nav_app_selection_badge">%1$d Configured</string>
+
+    <!-- App Selection Screen -->
+    <string name="choose_apps_title">Choose Protected Apps</string>
+    <string name="choose_apps_subtitle">Select applications to place under guardian lock</string>
+    <string name="search_apps_placeholder">Search installed applications…</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_save_selection">Save Selection (%1$d)</string>
+    <string name="dialog_clear_title">Clear Selection?</string>
+    <string name="dialog_clear_desc">This will deselect all chosen applications. You can re-select them at any time.</string>
+    <string name="dialog_clear_confirm">Clear All</string>
+    <string name="dialog_clear_cancel">Cancel</string>
+    <string name="state_loading_apps">Scanning launchable applications…</string>
+    <string name="state_empty_search">No applications matching "%1$s"</string>
+    <string name="state_empty_installed">No launchable applications discovered.</string>
+    <string name="selected_apps_count_badge">%1$d Selected</string>
+    <string name="selection_saved_toast">Protected application list updated</string>
+    <string name="selection_disclaimer">Notice: Selecting applications marks them for protection. Enforcement requires authentication setup.</string>
+
+    <string name="nav_auth_settings_title">Authentication Settings</string>
+    <string name="nav_auth_settings_desc">Configure master PIN, lock patterns, or password authentication</string>
+    <string name="nav_auth_settings_badge">Not Configured</string>
+
+    <!-- Authentication Core & Setup Strings -->
+    <string name="auth_core_title">Authentication Core</string>
+    <string name="auth_configured_status">ACTIVE</string>
+    <string name="auth_not_configured_status">NOT SET</string>
+    <string name="btn_setup_auth">Set Up Lock Method</string>
+    <string name="btn_change_auth">Change Lock Method</string>
+    <string name="btn_test_auth">Test Lock Verification</string>
+    <string name="btn_remove_auth">Remove Credential</string>
+    <string name="dialog_remove_auth_title">Remove Credential?</string>
+    <string name="dialog_remove_auth_desc">Removing the authentication credential will disarm all application locks until a new credential is configured.</string>
+    <string name="dialog_remove_auth_confirm">Remove</string>
+    <string name="dialog_remove_auth_cancel">Cancel</string>
+
+    <!-- Choose Lock Method -->
+    <string name="choose_auth_title">Choose Lock Method</string>
+    <string name="choose_auth_desc">Select your preferred cybersecurity authentication barrier</string>
+    <string name="pin_title">Numeric PIN</string>
+    <string name="pin_desc">4 to 8 digit numerical passcode with scrambled tactile keypad</string>
+    <string name="password_title">Alphanumeric Password</string>
+    <string name="password_desc">High-entropy passphrase with letters and numbers</string>
+    <string name="pattern_title">Cyber Vector Pattern</string>
+    <string name="pattern_desc">3x3 glowing energy circuit mesh connecting at least 4 nodes</string>
+
+    <!-- PIN Setup -->
+    <string name="pin_setup_title">Configure Security PIN</string>
+    <string name="pin_setup_step1">Enter a 4 to 8 digit master PIN</string>
+    <string name="pin_setup_step2">Re-enter your PIN to confirm</string>
+    <string name="pin_error_min_length">PIN must be between 4 and 8 digits</string>
+    <string name="pin_error_mismatch">PINs do not match. Please start over.</string>
+
+    <!-- Password Setup -->
+    <string name="password_setup_title">Configure Master Password</string>
+    <string name="password_setup_step1">Enter a strong master password (min 6 characters)</string>
+    <string name="password_setup_step2">Re-enter password to confirm</string>
+    <string name="password_error_min_length">Password must be at least 6 characters</string>
+    <string name="password_error_alphanumeric">Password must contain at least one letter and one number</string>
+    <string name="password_error_mismatch">Passwords do not match. Please try again.</string>
+
+    <!-- Pattern Setup -->
+    <string name="pattern_setup_title">Configure Vector Pattern</string>
+    <string name="pattern_setup_step1">Draw a pattern connecting at least 4 nodes</string>
+    <string name="pattern_setup_step2">Draw the same pattern again to confirm</string>
+    <string name="pattern_error_min_nodes">Pattern must connect at least 4 nodes</string>
+    <string name="pattern_error_mismatch">Patterns do not match. Please try again.</string>
+    <string name="pattern_btn_clear">Clear &amp; Redraw</string>
+
+    <!-- Verification -->
+    <string name="auth_verify_title">Security Verification</string>
+    <string name="auth_verify_subtitle">Enter credentials to unlock access</string>
+    <string name="auth_verify_success">Access Granted. Identity verified.</string>
+    <string name="auth_verify_error">Incorrect credential. Please try again.</string>
+    <string name="auth_verify_attempts_left">Incorrect credential. %1$d attempts remaining before temporary lockout.</string>
+    <string name="auth_verify_lockout">Security lockout active. Try again in %1$d seconds.</string>
+
+    <string name="nav_anim_studio_title">Animation Studio</string>
+    <string name="nav_anim_studio_desc">Customize futuristic cyber reactor transitions and unlock visual effects</string>
+    <string name="nav_anim_studio_badge">Preview</string>
+
+    <string name="nav_event_log_title">Security Event Log</string>
+    <string name="nav_event_log_desc">Audit chronological security attempts, trigger alerts, and system access</string>
+    <string name="nav_event_log_badge">0 Events</string>
+
+    <string name="nav_general_settings_title">General Settings</string>
+    <string name="nav_general_settings_desc">Customize appearance themes, system preferences, and behavior</string>
+    <string name="nav_general_settings_badge">Preferences</string>
+
+    <string name="nav_backup_restore_title">Backup &amp; Restore</string>
+    <string name="nav_backup_restore_desc">Export encrypted configuration packages and restore defense profiles</string>
+    <string name="nav_backup_restore_badge">Inactive</string>
+
+    <!-- Additional Sections -->
+    <string name="battery_saver_title">Battery &amp; Background Execution</string>
+    <string name="battery_saver_desc">Background execution optimization status for persistent guardian protection</string>
+    <string name="battery_saver_badge">Not Configured</string>
+
+    <string name="permission_status_title">Permission Verification</string>
+    <string name="permission_status_label">Status: Not Checked</string>
+    <string name="permission_status_desc">System permissions (Usage Stats, Overlay, Device Admin) have not been evaluated or requested in this build.</string>
+
+    <string name="recent_activity_title">Security Audit Feed</string>
+    <string name="recent_activity_empty_title">No Security Events Recorded</string>
+    <string name="recent_activity_empty_desc">Access attempts, unlock events, and security trigger diagnostics will appear here once app protection is active.</string>
+
+    <!-- Themes -->
+    <string name="theme_selection_title">Visual Theme</string>
+    <string name="theme_selection_subtitle">Select your Black &amp; Gold Cinematic Security palette</string>
+    <string name="theme_cyber_reactor_name">Obsidian Gold (Default)</string>
+    <string name="theme_cyber_reactor_desc">Obsidian #0B0B0D, Brushed Gold #D4AF5A, Champagne #F0D99B</string>
+    <string name="theme_neon_phantom_name">Champagne Sovereign</string>
+    <string name="theme_neon_phantom_desc">Deep Obsidian, Radiant Gold #E2C16B, Warm Ivory #F6E3B4</string>
+    <string name="theme_dark_titanium_name">Brushed Titanium Gold</string>
+    <string name="theme_dark_titanium_desc">Graphite Obsidian, Warm Bronze Gold #C8A96A, Muted Brass</string>
+    <string name="theme_holographic_blue_name">Imperial Gilded Vault</string>
+    <string name="theme_holographic_blue_desc">Deep Obsidian, Imperial Gold #DFB860, Pale Gold highlights</string>
+    <string name="theme_crimson_security_name">Sentinel Gold &amp; Crimson</string>
+    <string name="theme_crimson_security_desc">Obsidian Black, Sentinel Gold #D4AF5A, Tactical Crimson alerts</string>
+    <string name="theme_active_badge">ACTIVE</string>
+    <string name="theme_apply_btn">Apply Theme</string>
+
+    <!-- Placeholders info -->
+    <string name="placeholder_scope_notice">Foundation Build Notice</string>
+    <string name="placeholder_app_selection_title">App Selection Matrix</string>
+    <string name="placeholder_app_selection_desc">Application monitoring, package enumeration, and real-time locking will be implemented in subsequent phases. No system applications are currently intercepted.</string>
+    <string name="placeholder_auth_settings_title">Authentication Core</string>
+    <string name="placeholder_auth_settings_desc">Biometric prompts, PIN cipher storage, and pattern verification logic are intentionally unprovisioned in Prompt 1 foundation build.</string>
+    <string name="placeholder_anim_studio_title">Animation Studio</string>
+    <string name="placeholder_anim_studio_desc">The 30 cinematic unlock transition effects and visual shaders are scheduled for implementation in upcoming modules.</string>
+    <string name="placeholder_backup_title">Backup &amp; Restore Vault</string>
+    <string name="placeholder_backup_desc">Encrypted local archive and cloud backup capabilities are not yet enabled.</string>
+
+    <!-- Security Event Log -->
+    <string name="log_filter_all">All Logs</string>
+    <string name="log_filter_alerts">Alerts</string>
+    <string name="log_filter_system">System</string>
+    <string name="log_clear_btn">Clear Log</string>
+
+    <!-- General Settings -->
+    <string name="settings_section_appearance">Appearance &amp; Theme</string>
+    <string name="settings_current_theme_label">Active Visual Theme</string>
+    <string name="settings_section_general">System Control</string>
+    <string name="settings_haptic_title">Tactile Haptics</string>
+    <string name="settings_haptic_desc">Subtle vibration feedback on keypad and card touch</string>
+    <string name="settings_stealth_title">Stealth Mode</string>
+    <string name="settings_stealth_desc">Conceal app lock notifications from public lock screen</string>
+    <string name="settings_reduced_motion_title">Reduced Motion</string>
+    <string name="settings_reduced_motion_desc">Minimize energy pulses and transition animations</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_about_desc">Lockora • Foundation &amp; Premium UI v1.0.0</string>
+    <string name="device_admin_label">Lockora Anti-Uninstall Shield</string>
+    <string name="device_admin_description">Prevents unauthorized uninstallation or force-stopping of Lockora without verifying your Master PIN, Pattern, or Password.</string>
+</resources>

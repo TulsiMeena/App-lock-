@@ -1,0 +1,25 @@
+package com.example.ui.navigation
+
+sealed class Screen(val route: String) {
+  data object Onboarding : Screen("onboarding")
+  data object Dashboard : Screen("dashboard")
+  data object AppSelection : Screen("app_selection")
+  data object AuthSettings : Screen("auth_settings")
+  data object ChooseAuthMethod : Screen("choose_auth_method")
+  data object PinSetup : Screen("pin_setup")
+  data object PasswordSetup : Screen("password_setup")
+  data object PatternSetup : Screen("pattern_setup")
+  data object AuthVerify : Screen("auth_verify")
+  data object AnimationStudio : Screen("animation_studio")
+  data object SecurityEventLog : Screen("security_event_log")
+  data object GeneralSettings : Screen("general_settings")
+  data object ThemeSelection : Screen("theme_selection")
+  data object BackupRestore : Screen("backup_restore")
+  data object DecoySettings : Screen("decoy_settings")
+  data object DecoyHub : Screen("decoy_hub")
+  data object AutoLockSettings : Screen("auto_lock_settings")
+  data object PermissionsSetup : Screen("permissions_setup")
+  data object Pin3DStudio : Screen("pin_3d_studio")
+  data object Pattern3DStudio : Screen("pattern_3d_studio")
+  data object Password3DStudio : Screen("password_3d_studio")
+}
